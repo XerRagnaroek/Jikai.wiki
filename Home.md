@@ -3,7 +3,7 @@ Jikai is a discord bot with the purpose of notifying its users when new episodes
 
 ## Available commands
 ### Server commands
-* !register
+* [!register](https://github.com/XerRagnaroek/Jikai/wiki/!register)
 ### PM commands
 * !config
 * !custom_title
